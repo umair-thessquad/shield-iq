@@ -30,10 +30,10 @@
 
                 <div class="col-lg-2 col-6">
                     <ul class="siq-footer__list">
-                        <li><a href="index.php">Home</a></li>
-                        <li><a href="about.php">About Us</a></li>
-                        <li><a href="products.php">Products</a></li>
-                        <li><a href="applications.php">Applications</a></li>
+                        <li><a href="<?php echo $site_url ?>index.php">Home</a></li>
+                        <li><a href="<?php echo $site_url ?>about.php">About Us</a></li>
+                        <li><a href="<?php echo $site_url ?>products.php">Products</a></li>
+                        <li><a href="<?php echo $site_url ?>applications.php">Applications</a></li>
                     </ul>
                 </div>
 

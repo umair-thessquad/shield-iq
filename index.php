@@ -2,19 +2,19 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ShieldIQ Insulation</title>
-<!-- <link rel="stylesheet" href="assets/css/style.css"> -->
-<!-- Bootstrap 5 CSS -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>ShieldIQ Insulation</title>
+    <!-- <link rel="stylesheet" href="assets/css/style.css"> -->
+    <!-- Bootstrap 5 CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
 
-<!-- Bootstrap Icons (used by the footer social icons) -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Bootstrap Icons (used by the footer social icons) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
-<!-- Project CSS: Bootstrap must come first so your styles can override it -->
-<link rel="stylesheet" href="assets/css/custom.css">
-<!-- <link rel="stylesheet" href="assets/css/style.css"> -->
+    <!-- Project CSS: Bootstrap must come first so your styles can override it -->
+    <link rel="stylesheet" href="assets/css/custom.css">
+    <!-- <link rel="stylesheet" href="assets/css/style.css"> -->
 
 </head>
 <body>
@@ -22,15 +22,7 @@
 <?php require_once 'elements/header.php'; ?>
 
 <?php
-/**
- * Shield IQ – Home page
- * Every home section lives in this file. Each section has its own id and a
- * "siq-" prefixed root class so styles never collide with other pages.
- *
- * Image folder : assets/images/home/
- * Repeated blocks (hero slides, process cards, products, why cards, industries)
- * are driven by the arrays below. Edit the arrays, not the markup.
- */
+
 
 $img = 'assets/images/home/';
 
@@ -237,7 +229,7 @@ $industries = [
 
         <section id="home-datasheet" class="siq-datasheet">
             <div class="container">
-                <div class="siq-datasheet__banner" style="--siq-datasheet-bg: url('<?= $img ?>datasheet-banner.png');">
+                <div class="siq-datasheet__banner" style="background-image: url('<?= $img ?>datasheet-banner.jpg');">
                     <div class="siq-datasheet__content">
                         <h2 class="siq-datasheet__title">Need the technical data sheet?</h2>
                         <p class="siq-datasheet__text">Data sheets and test reports are published at launch.<br>Until then, request one with your enquiry.</p>
@@ -246,13 +238,13 @@ $industries = [
                 </div>
             </div>
         </section>
+
     </div>
 </main>
 
 
 <!-- footer section -->
 <?php require_once 'elements/footer.php'; ?>
-
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="assets/js/script.js"></script>

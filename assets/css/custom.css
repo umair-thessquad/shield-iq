@@ -274,7 +274,11 @@
     border-radius: 18px;
     background: rgba(255, 255, 255, .05);
 }
-.siq-why__icon { height: 62px; width: auto; margin-bottom: 38px; }
+.siq-why__icon { 
+    height: 110px !important;
+    width: auto;
+    margin-bottom: 38px;
+}
 .siq-why__title { margin: 0 0 22px; font-size: 17px; font-weight: 400; line-height: 1.5; text-transform: uppercase; color: #fff; }
 .siq-why__text { margin: 0; font-size: 12.5px; line-height: 1.6; color: var(--siq-text-on-dark-muted); }
 
@@ -299,9 +303,7 @@
 .siq-industries__icon img { width: 55px; height: 55px; object-fit: contain; }
 .siq-industries__label { font-size: 13.5px; font-weight: 600; line-height: 1.3; color: var(--siq-navy); }
 
-/* =========================================================
-   7. DATA SHEET CTA
-   ========================================================= */
+/* ==========================================  7. DATA SHEET CTA    =============== */
 .siq-datasheet { padding: 20px 0 80px; background: transparent; }
 .siq-band-light .siq-datasheet { background: transparent; }
 .siq-datasheet__banner {
@@ -309,7 +311,10 @@
     display: flex; align-items: center; justify-content: space-between; gap: 24px;
     min-height: 140px; padding: 24px 40px;
     border-radius: 18px;
-    background: var(--siq-datasheet-bg) center / cover no-repeat, var(--siq-navy);
+    background-color: var(--siq-navy);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
     color: #fff;
 }
 .siq-datasheet__content { max-width: 380px; position: relative; z-index: 1; }
@@ -379,4 +384,352 @@
     .siq-btn, .siq-products__arrow, .siq-footer__social a { transition: none; }
     .siq-btn--primary:hover, .siq-products__arrow:hover { transform: none; }
     .siq-header__link { transition: none; }
+}
+
+
+/* =========================================================
+   ABOUT PAGE – append to custom.css
+   Prefix: abt-   Section roots:
+   #about-hero | #about-story | #about-facility | #about-values | #about-leadership
+   ========================================================= */
+
+/* ---------- Shared ---------- */
+.abt-heading {
+    margin: 0 0 22px;
+    font-size: clamp(26px, 3vw, 32px);
+    font-weight: 700;
+    color: rgba(16, 42, 74, .55);
+}
+.abt-heading--card { margin: 0; }
+
+.abt-card {
+    background: linear-gradient(180deg, #fff 0%, #F5F7FA 100%);
+    border: 1.5px solid #C6D0DE;
+    border-radius: 22px;
+    box-shadow: var(--siq-shadow);
+    padding: 28px 32px;
+}
+.abt-card__head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin-bottom: 20px; }
+.abt-card__icon { width: 38px; height: auto; flex: 0 0 auto; }
+.abt-card__text { margin: 0; font-size: 14px; line-height: 1.7; color: var(--siq-navy); }
+
+/* =========================================================
+   1. ABOUT HERO
+   ========================================================= */
+.abt-hero {
+    background-color: var(--siq-navy);
+    background-position: right center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: clamp(420px, 40vw, 520px);
+    display: flex; align-items: center;
+    color: var(--siq-white);
+}
+.abt-hero .container { width: 100%; }
+.abt-hero__content { max-width: 520px; padding: 60px 0; }
+.abt-hero__title { margin: 0 0 22px; font-size: clamp(34px, 4.4vw, 50px); font-weight: 300; line-height: 1.1; }
+.abt-hero__title strong { font-weight: 700; }
+.abt-hero__text { margin: 0 0 22px; font-size: 16px; line-height: 1.65; color: var(--siq-text-on-dark-muted); }
+.abt-hero__text strong { color: var(--siq-white); font-weight: 700; }
+
+/* =========================================================
+   2. OUR STORY
+   ========================================================= */
+.abt-story { padding: 80px 0; background: var(--siq-light-bg); }
+.abt-story__img {
+    display: block; width: 100%;
+    aspect-ratio: 16 / 10; object-fit: cover;
+    border-radius: 22px; box-shadow: var(--siq-shadow);
+}
+.abt-story__text { margin: 0 0 20px; max-width: 520px; font-size: 14.5px; line-height: 1.7; color: var(--siq-navy); }
+.abt-story__text:last-child { margin-bottom: 0; }
+
+/* =========================================================
+   3. FACILITY / VISION / MISSION
+   ========================================================= */
+.abt-facility { padding: 80px 0; background: #F5F7FA; }
+.abt-facility__card { height: 100%; }
+.abt-facility__text { margin: 0 0 22px; font-size: 14px; line-height: 1.7; letter-spacing: .02em; color: var(--siq-navy); }
+.abt-facility__table { width: 100%; border-collapse: collapse; font-size: 13.5px; color: var(--siq-navy); }
+.abt-facility__table tr { border-bottom: 1px solid #C6D0DE; }
+.abt-facility__table tr:first-child { border-top: 1px solid #C6D0DE; }
+.abt-facility__table th,
+.abt-facility__table td { padding: 8px 12px 8px 0; vertical-align: top; }
+.abt-facility__table th { width: 28%; font-weight: 400; border-right: 1px solid #C6D0DE; }
+.abt-facility__table td { padding-left: 14px; }
+.abt-facility__note { margin: 22px 0 0; font-size: 11px; font-style: italic; line-height: 1.5; color: var(--siq-text-on-light-muted); }
+
+.abt-vision, .abt-mission { flex: 1 1 auto; }
+.abt-mission__list { margin: 0; padding: 0; list-style: none; }
+.abt-mission__list li {
+    position: relative; padding-left: 20px; margin-bottom: 14px;
+    font-size: 13.5px; line-height: 1.6; color: var(--siq-navy);
+}
+.abt-mission__list li:last-child { margin-bottom: 0; }
+.abt-mission__list li::before {
+    content: ""; position: absolute; left: 2px; top: .6em;
+    width: 6px; height: 6px;
+    border-top: 1.5px solid var(--siq-red); border-right: 1.5px solid var(--siq-red);
+    transform: rotate(45deg);
+}
+
+/* =========================================================
+   4. WHAT WE HOLD OURSELVES TO
+   ========================================================= */
+.abt-values { padding: 80px 0 90px; background: var(--siq-light-bg); }
+.abt-values__heading { margin: 0 0 30px; font-size: 28px; font-weight: 700; color: var(--siq-navy); }
+.abt-values__card {
+    height: 100%; text-align: center;
+    padding: 28px 22px 30px;
+    border-radius: 14px;
+    background: linear-gradient(180deg, #fff 0%, #F5F7FA 100%);
+    box-shadow: var(--siq-shadow);
+}
+.abt-values__card { transition: transform .2s ease, box-shadow .2s ease; }
+@media (hover: hover) and (pointer: fine) {
+    .abt-values__card:hover { transform: translateY(-3px); }
+}
+.abt-values__icon { height: 100px !important; width: auto; margin-bottom: 20px; }
+.abt-values__title { margin: 0 0 14px; font-size: 17px; font-weight: 700; color: var(--siq-navy); }
+.abt-values__text { margin: 0 auto; max-width: 230px; font-size: 12.5px; line-height: 1.6; color: var(--siq-navy); }
+
+/* =========================================================
+   5. LEADERSHIP + GLOBAL FOCUS
+   ========================================================= */
+.abt-leadership { padding: 90px 0; background: #F5F7FA; }
+.abt-leader {
+    position: relative; overflow: hidden;
+    aspect-ratio: 0.85 / 1;
+    border-radius: 18px;
+    background: var(--abt-leader-img) center / cover no-repeat, var(--siq-navy);
+    box-shadow: var(--siq-shadow);
+}
+.abt-leader::before {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(16, 42, 74, 0) 55%, rgba(16, 42, 74, .85) 100%);
+}
+.abt-leader__info { position: absolute; left: 16px; right: 52px; bottom: 14px; z-index: 1; color: var(--siq-white); }
+.abt-leader__name { margin: 0; font-size: clamp(15px, 1.5vw, 19px); font-weight: 400; line-height: 1.2; }
+.abt-leader__role { margin: 2px 0 0; font-size: 13px; color: var(--siq-text-on-dark-muted); }
+.abt-leader__arrow {
+    position: absolute; right: 12px; bottom: 12px; z-index: 1;
+    width: 22px; height: 22px; border-radius: 50%;
+    background: var(--siq-red);
+}
+.abt-leader__arrow::after {
+    content: ""; position: absolute; top: 50%; left: 50%;
+    width: 5px; height: 5px;
+    border-top: 1.5px solid #fff; border-right: 1.5px solid #fff;
+    transform: translate(-65%, -50%) rotate(45deg);
+}
+
+.abt-global__text { margin: 0 0 18px; font-size: 14px; line-height: 1.65; color: var(--siq-navy); }
+.abt-global__btn { margin-top: 18px; }
+.abt-global__img { max-width: 100%; height: auto; max-height: 260px; }
+
+/* =========================================================
+   Responsive
+   ========================================================= */
+@media (max-width: 991.98px) {
+    .abt-story, .abt-facility, .abt-values, .abt-leadership { padding: 56px 0; }
+    .abt-hero { background-position: 70% center; }
+}
+@media (max-width: 767.98px) {
+    .abt-card { padding: 22px 20px; }
+    .abt-hero { min-height: 0; }
+    .abt-hero__text { font-size: 15px; }
+    .abt-facility__table th { width: 34%; }
+    .abt-values__heading { font-size: 24px; }
+    .abt-leader__name { font-size: 15px; }
+}
+
+
+
+
+/* =========================================================
+   APPLICATIONS PAGE – append to custom.css
+   Prefix: app-   Section roots:
+   #app-explorer | #app-industries | #app-who
+   ========================================================= */
+
+/* ---------- Shared heading row ---------- */
+.app-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 24px; margin-bottom: 30px; }
+.app-head__title { margin: 0; font-size: 28px; font-weight: 700; color: var(--siq-navy); }
+.app-head__note { margin: 0; font-size: 13.5px; color: var(--siq-text-on-light-muted); }
+
+/* =========================================================
+   1. EXPLORER
+   ========================================================= */
+.app-explorer { padding: 70px 0 80px; background: var(--siq-navy); color: var(--siq-white); }
+.app-explorer__title { margin: 0 0 10px; font-size: clamp(32px, 4vw, 44px); font-weight: 600; line-height: 1.15; }
+.app-explorer__title span { font-weight: 300; }
+.app-explorer__sub { margin: 0 0 36px; font-size: 16px; color: var(--siq-text-on-dark-muted); }
+
+/* 3D viewer */
+.app-viewer {
+    position: relative; overflow: hidden; height: 100%;
+    min-height: 340px; aspect-ratio: 1.38 / 1;
+    border-radius: 18px;
+    background:
+        linear-gradient(160deg, rgba(255, 255, 255, .16) 0%, rgba(255, 255, 255, 0) 60%),
+        var(--siq-navy);
+}
+.app-viewer__model {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    --poster-color: transparent;
+    --progress-bar-color: var(--siq-red);
+    background: transparent;
+    cursor: grab;
+}
+.app-viewer__model:active { cursor: grabbing; }
+.app-viewer__loading { display: flex; align-items: center; justify-content: center; height: 100%; font-size: 14px; color: var(--siq-text-on-dark-muted); }
+.app-viewer__hint { position: absolute; left: 18px; bottom: 14px; z-index: 2; margin: 0; font-size: 12.5px; color: var(--siq-text-on-dark-muted); pointer-events: none; }
+
+/* Markers (model-viewer hotspots) */
+/* smooth size change when a marker becomes active */
+.app-marker {
+    --app-marker-size: 28px;
+    box-sizing: border-box;
+    display: flex; align-items: center; justify-content: center;
+    position: relative;
+    width: var(--app-marker-size);
+    height: var(--app-marker-size);
+    min-width: var(--app-marker-size);
+    min-height: var(--app-marker-size);
+    aspect-ratio: 1 / 1;                 /* always square, so always a circle */
+    margin: calc(var(--app-marker-size) / -2) 0 0 calc(var(--app-marker-size) / -2);
+    padding: 0;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, .9);
+    background: var(--siq-navy); color: var(--siq-white);
+    font: 700 12px/1 var(--siq-font);
+    text-align: center;
+    overflow: visible;
+    box-shadow: 0 0 0 6px rgba(254, 64, 64, .28);
+    cursor: pointer;
+    opacity: .55;
+    transition: opacity .3s ease, background-color .2s ease, box-shadow .2s ease,
+                width .25s ease, height .25s ease, min-width .25s ease, min-height .25s ease, margin .25s ease;
+}
+
+/* ACTIVE marker: bigger, white with red ring, pulsing ring, name label */
+.app-marker.is-active {
+    --app-marker-size: 40px;
+    background: var(--siq-red);
+    color: var(--siq-white);
+    font-size: 15px;
+    border: 3px solid var(--siq-red);
+    box-shadow: 0 0 0 5px rgba(254, 64, 64, .35), 0 6px 18px rgba(0, 0, 0, .35);
+    opacity: 1;
+    animation: none;
+}
+.app-marker.is-active::before {
+    content: ""; position: absolute; inset: -8px;
+    border-radius: 50%; border: 2px solid var(--siq-red);
+    animation: appRing 1.6s ease-out infinite;
+    pointer-events: none;
+}
+.app-marker.is-active::after {
+    content: attr(aria-label);
+    position: absolute; left: 50%; bottom: calc(100% + 14px);
+    transform: translateX(-50%);
+    padding: 6px 12px; border-radius: 999px;
+    background: var(--siq-navy); color: var(--siq-white);
+    border: 1px solid rgba(255, 255, 255, .3);
+    font: 600 12.5px/1.2 var(--siq-font); white-space: nowrap;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, .3);
+    pointer-events: none;
+}
+@keyframes appRing {
+    0%   { transform: scale(.75); opacity: .9; }
+    100% { transform: scale(1.7); opacity: 0; }
+}
+
+/* inactive markers: slightly smaller so the active one stands out */
+.app-marker:not(.is-active) { --app-marker-size: 28px; font-size: 12px; }
+
+/* Panel */
+.app-panel { height: 100%; padding: 28px; border-radius: 18px; background: rgba(255, 255, 255, .07); }
+.app-panel__title { margin: 0 0 14px; font-size: 22px; font-weight: 700; color: var(--siq-white); }
+.app-panel__product {
+    margin: 0 0 14px; padding: 10px 14px;
+    border-radius: 8px; background: #F5F7FA; color: var(--siq-navy);
+    font-size: 15px; font-weight: 600;
+}
+.app-panel__text { margin: 0 0 10px; min-height: 66px; font-size: 15px; line-height: 1.6; color: var(--siq-text-on-dark-muted); }
+.app-panel__list { margin: 0 0 22px; padding: 0; list-style: none; display: grid; gap: 8px; }
+.app-panel__item {
+    width: 100%; display: flex; align-items: center; gap: 10px;
+    padding: 9px 12px; border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, .22); background: transparent;
+    color: var(--siq-white); font: 600 13.5px var(--siq-font); text-align: left;
+    cursor: pointer; transition: background-color .2s ease, color .2s ease;
+}
+.app-panel__item:hover { background: rgba(255, 255, 255, .08); }
+.app-panel__item:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.app-panel__item.is-active { background: #F5F7FA; border-color: transparent; color: var(--siq-navy); }
+.app-panel__num {
+    flex: 0 0 auto; width: 18px; height: 18px; border-radius: 50%;
+    display: inline-flex; align-items: center; justify-content: center;
+    background: var(--siq-red); color: var(--siq-white); font-size: 11px; font-weight: 700;
+}
+.app-panel__cta { display: block; width: 100%; padding: 13px 20px; text-align: center; font-size: 15px; font-weight: 700; }
+
+/* =========================================================
+   2. INDUSTRIES WE SERVE
+   ========================================================= */
+.app-industries { padding: 80px 0 90px; background: var(--siq-light-bg); }
+.app-ind {
+    height: 100%; display: flex; flex-direction: column;
+    padding: 22px 22px 24px;
+    border-radius: 18px; border: 1px solid rgba(198, 208, 222, .7);
+    background: linear-gradient(180deg, #fff 0%, #F5F7FA 100%);
+    box-shadow: var(--siq-shadow);
+    transition: transform .2s ease;
+}
+@media (hover: hover) and (pointer: fine) { .app-ind:hover { transform: translateY(-3px); } }
+.app-ind__head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid #C6D0DE; }
+.app-ind__title { margin: 0; font-size: 20px; font-weight: 700; line-height: 1.25; color: var(--siq-navy); }
+.app-ind__icon { width: 50px; height: 50px; object-fit: contain; flex: 0 0 auto; }
+.app-ind__text { margin: 18px 0 14px; font-size: 14px; line-height: 1.55; color: var(--siq-navy); }
+.app-ind__meta { margin: 0 0 18px; font-size: 12.5px; line-height: 1.55; color: var(--siq-text-on-light-muted); }
+.app-ind__btn { align-self: flex-start; margin-top: auto; padding: 6px 14px; font-size: 13px; border-radius: 6px; }
+
+/* =========================================================
+   3. WHO WE WORK WITH
+   ========================================================= */
+.app-who { padding: 80px 0 90px; background: var(--siq-white); }
+.app-who__wrap { border-radius: 14px; }
+.app-who__table { width: 100%; min-width: 760px; border-collapse: collapse; font-size: 14px; color: #000; }
+.app-who__table th, .app-who__table td { padding: 18px 24px; vertical-align: middle; text-align: left; }
+.app-who__table thead th {
+    background: #F5F7FA; color: var(--siq-text-on-light-muted);
+    font-size: 13.5px; font-weight: 700; border-bottom: 1px solid #C6D0DE;
+}
+.app-who__table thead th:first-child { border-top-left-radius: 14px; }
+.app-who__table thead th:last-child { border-top-right-radius: 14px; }
+.app-who__table tbody th { font-weight: 700; width: 36%; }
+.app-who__table tbody td:nth-child(2) { width: 42%; }
+.app-who__table tbody tr { border-bottom: 1px solid #C6D0DE; }
+.app-who__table tbody tr:last-child { border-bottom: 0; }
+.app-who__table th:not(:last-child), .app-who__table td:not(:last-child) { border-right: 1px solid #C6D0DE; }
+.app-who__table a { color: #000; text-decoration: underline; text-underline-offset: 3px; }
+.app-who__table a:hover { color: var(--siq-red); }
+
+/* =========================================================
+   Responsive
+   ========================================================= */
+@media (max-width: 991.98px) {
+    .app-explorer { padding: 50px 0 56px; }
+    .app-industries, .app-who { padding: 56px 0; }
+    .app-viewer { aspect-ratio: 1.3 / 1; }
+}
+@media (max-width: 767.98px) {
+    .app-head__title { font-size: 24px; }
+    .app-panel { padding: 22px 18px; }
+    .app-marker { --app-marker-size: 28px; font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .app-marker, .app-panel__item, .app-ind { transition: none; }
+    .app-marker.is-active { animation: none; }
 }
